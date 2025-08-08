@@ -1,0 +1,176 @@
+.attempt-page {
+    display: flex;
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.problem-details {
+    width: 50%;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    background-color: white;
+    border-right: 1px solid #ddd;
+}
+
+.editor-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.editor-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.sample-io-section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 22%;
+}
+
+.io-block {
+    width: 48%;
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+pre {
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.run-btn,
+.submit-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.run-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.submit-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.run-result,
+.submit-result {
+    margin-top: 20px;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.test-case-container {
+    width: 100%;
+}
+
+/* .extra-title {
+    text-align: center;
+    margin-bottom: 4%;
+    margin-top: 2%;
+    font-weight: bolder;
+   
+background-color: #332e2e;
+color: #FFFFFF;
+
+font-size: 50px;
+padding: 10px;
+border-radius: 5px;
+
+}
+
+*/
+.extra-title {
+    text-align: center;
+    /* Center align the text */
+    margin: 20px 0;
+    /* Add top and bottom margin */
+    font-weight: bold;
+    /* Use bold font weight */
+    background-color: #f8f9fa;
+    /* Light background color for contrast */
+    color: #333;
+    /* Dark text color for readability */
+    font-size: 36px;
+    /* Slightly smaller font size for a cleaner look */
+    padding: 15px;
+    /* Add padding for spacing around the text */
+    border-radius: 5px;
+    /* Optional rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* Optional shadow for depth */
+    border: 1px solid #ccc;
+    /* Optional border for structure */
+}
+
+
+.extra-text {
+    /* font-weight: bolder; */
+    font-size: large;
+}
+
+.left-side {
+    width: 50%;
+    margin-bottom: 5%;
+}
+
+.right-side {
+    width: 50%;
+}
+
+.indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+.congratulations-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.congratulations-banner {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    animation: fadeOut 3s forwards;
+}
+
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
